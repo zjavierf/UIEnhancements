@@ -16,9 +16,8 @@ DM `zjavierf` on discord for any mods you would like to see with a background.
 ---
 
 <details>
-<summary><h2>SCREENSHOTS (Click to expand)</h2></summary>
+<summary><h2>Screenshots (Click to expand)</h2></summary>
 
-### Settings Interface & Customization
 <p align="center">
   <img width="80%" alt="Main Mod Settings" src="https://github.com/user-attachments/assets/851e11d8-f52e-420e-bd17-4133f3833bc9" />
 </p>
@@ -27,7 +26,6 @@ DM `zjavierf` on discord for any mods you would like to see with a background.
   <img width="45%" alt="Global Customization" src="https://github.com/user-attachments/assets/d4305cbb-a546-4442-a564-36a7c6d7e6c8" />
 </p>
 
-### In-Game UI Elements
 <p align="center">
   <img width="45%" alt="Gameplay Settings Background" src="https://github.com/user-attachments/assets/d9a08ef9-174d-4755-9dc7-30aa9d5d192b" />
   <img width="45%" alt="Level Selection Background" src="https://github.com/user-attachments/assets/3947e7d2-00f1-4afd-8bd0-a867b1279130" />
@@ -47,7 +45,11 @@ DM `zjavierf` on discord for any mods you would like to see with a background.
   <img width="45%" alt="BS+ Music Background" src="https://github.com/user-attachments/assets/c9c4db15-ce62-47d3-bf86-705176266fbc" />
 </p>
 
-### Overview
+<p align="center">
+  <img width="45%" src="https://github.com/user-attachments/assets/a6366ac7-6a0b-4f26-bd66-056085d32c22" />
+  <img width="45%" alt="Overview Banner" src="https://github.com/user-attachments/assets/901390b4-9bb5-4e6a-9ff4-a5abf172c0ab" />
+</p>
+
 <p align="center">
   <img width="80%" alt="Overview Banner" src="https://github.com/user-attachments/assets/1c062a4b-199d-4a32-ac09-0f39a8c6b4d8" />
 </p>
@@ -91,4 +93,4 @@ Choose which menus get a nice background panel:
 ---
 
 ## This mod is inspired by [LevelerDetailerView](https://git.gay/TheBlackParrot/BS_LevelerDetailerView) by [TheBlackParrot](https://git.gay/TheBlackParrot)
-PLEASE check out his mods
+PLEASE check out his mods, he's goated
