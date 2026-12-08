@@ -93,4 +93,4 @@ Choose which menus get a nice background panel:
 ---
 
 ## This mod is inspired by [LevelerDetailerView](https://git.gay/TheBlackParrot/BS_LevelerDetailerView) by [TheBlackParrot](https://git.gay/TheBlackParrot)
-PLEASE check out his mods, he's goated
+# PLEASE check out his mods, he's goated
