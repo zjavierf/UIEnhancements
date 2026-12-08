@@ -60,6 +60,7 @@ DM `zjavierf` on discord for any mods you would like to see with a background.
 
 Choose which menus get a nice background panel:
 
+- **Main Menu Background**: Adds a backdrop behind the main menu buttons and adapts to hidden buttons.
 - **Level Selection Background**: Adds a backdrop behind the song selection screens.
 - **Gameplay Settings Background**: Cleans up the look behind your modifiers and setup options.
 - **Leaderboard Background**: Frames the score leaderboards nicely.
@@ -67,10 +68,17 @@ Choose which menus get a nice background panel:
 - **Mods Background**: Styles the mod list menu.
 - **BeatLeader News Background**: Adds a background to the BeatLeader news board.
 - **BS+ Menu Music Background**: Wraps around the music player interface.
+- **Avatar Background**: Adds a backdrop behind the avatar editor.
+- **Player Options Background**: Styles the player options menu.
+- **Settings Menu Background**: Adds a backdrop behind the settings menu.
+- **Mod Settings Background**: Styles the mod settings list.
+- **Options Background**: Adds a backdrop behind the options menu.
 
 ### Customization Options
 - **Global & Selective Control**: Style everything at once with one click, or turn on individual settings if you want specific menus to look different from the rest.
 - **Borders & Transparency**: Easily tweak how see-through your panels are, pick custom colors, and add styled borders with their own colors and transparency.
+- **Menu Button Toggles**: Hide or show main menu buttons and promo banners from the settings menu.
+- **Reset to Defaults**: Reset all settings back to default anytime with a confirmation prompt.
 - **In-Game Settings**: Change any option on the fly by opening the **UI Enhancements** menu button right from the game.
 
 ---
