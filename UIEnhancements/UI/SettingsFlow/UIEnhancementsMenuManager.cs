@@ -1,4 +1,5 @@
 ﻿#nullable enable
+using System;
 using BeatSaberMarkupLanguage;
 using BeatSaberMarkupLanguage.MenuButtons;
 using JetBrains.Annotations;
@@ -7,7 +8,7 @@ using Zenject;
 namespace UIEnhancements.UI.SettingsFlow;
 
 [UsedImplicitly]
-public class UIEnhancementsMenuManager : IInitializable, System.IDisposable
+public class UIEnhancementsMenuManager : IInitializable, IDisposable
 {
     [Inject] private readonly UIEnhancementsFlowCoordinator _flowCoordinator = null!;
     private MenuButton? _menuButton;

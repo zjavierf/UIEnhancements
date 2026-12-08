@@ -3,9 +3,9 @@ using IPA;
 using IPA.Config;
 using IPA.Config.Stores;
 using JetBrains.Annotations;
+using SiraUtil.Zenject;
 using UIEnhancements.Configuration;
 using UIEnhancements.Installers;
-using SiraUtil.Zenject;
 using IPALogger = IPA.Logging.Logger;
 
 namespace UIEnhancements;
@@ -22,7 +22,6 @@ internal class Plugin
     {
         Log = logger;
         PluginConfig.Instance = conf.Generated<PluginConfig>();
-        
         zenjector.Install<MenuInstaller>(Location.Menu);
         Log.Info("UIEnhancements loaded");
     }

@@ -130,10 +130,25 @@
       <EmbeddedResource Include="UI\BSML\BSPlusMusicBackground.bsml" />
       <None Remove="UI\BSML\BeatleaderNewsBackground.bsml" />
       <EmbeddedResource Include="UI\BSML\BeatleaderNewsBackground.bsml" />
+      <None Remove="UI\BSML\AvatarBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\AvatarBackground.bsml" />
+      <None Remove="UI\BSML\ModSettingsBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\ModSettingsBackground.bsml" />
+      <None Remove="UI\BSML\OptionsBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\OptionsBackground.bsml" />
+      <None Remove="UI\BSML\PlayerOptionsBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\PlayerOptionsBackground.bsml" />
+      <None Remove="UI\BSML\SettingsBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\SettingsBackground.bsml" />
+      <None Remove="UI\BSML\MainMenuBackground.bsml" />
+      <EmbeddedResource Include="UI\BSML\MainMenuBackground.bsml" />
+      <None Remove="Resources\resetIcon.png" />
+      <EmbeddedResource Include="Resources\resetIcon.png" />
     </ItemGroup>
 
     <ItemGroup>
       <Folder Include="Resources\" />
+      <Folder Include="Utils\" />
     </ItemGroup>
     
 

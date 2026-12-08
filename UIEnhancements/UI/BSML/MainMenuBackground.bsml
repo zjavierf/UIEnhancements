@@ -1,0 +1,5 @@
+﻿<vertical anchor-pos-x="0" anchor-pos-y="-10" ignore-layout="true" child-control-height="false" horizontal-fit="PreferredSize" child-control-width="false" xsi:noNamespaceSchemaLocation="https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <horizontal id="OuterPanel" horizontal-fit="PreferredSize" pref-width="53" pref-height="75" bg="round-rect-panel" bg-alpha="~border-alpha" bg-color="~border-color" child-align="MiddleCenter">
+        <horizontal id="InnerPanel" horizontal-fit="PreferredSize" pref-width="50" pref-height="72" bg="round-rect-panel" bg-alpha="~bg-alpha" bg-color="~bg-color"/>
+    </horizontal>
+</vertical>

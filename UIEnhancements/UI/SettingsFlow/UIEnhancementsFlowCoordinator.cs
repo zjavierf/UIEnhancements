@@ -23,13 +23,7 @@ public class UIEnhancementsFlowCoordinator : FlowCoordinator
         }
     }
 
-    public void DismissSelf()
-    {
-        BeatSaberUI.MainFlowCoordinator.DismissFlowCoordinator(this);
-    }
+    public void DismissSelf() => BeatSaberUI.MainFlowCoordinator.DismissFlowCoordinator(this);
 
-    protected override void BackButtonWasPressed(ViewController topViewController)
-    {
-        BeatSaberUI.MainFlowCoordinator.DismissFlowCoordinator(this);
-    }
+    protected override void BackButtonWasPressed(ViewController topViewController) => DismissSelf();
 }

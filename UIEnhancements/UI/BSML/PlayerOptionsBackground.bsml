@@ -1,0 +1,5 @@
+﻿<vertical anchor-pos-y="-8.5" ignore-layout="true" child-control-height="false" horizontal-fit="PreferredSize" child-control-width="false" xsi:noNamespaceSchemaLocation="https://monkeymanboy.github.io/BSML-Docs/BSMLSchema.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <horizontal horizontal-fit="PreferredSize" pref-width="123" pref-height="83" bg="round-rect-panel" bg-alpha="~border-alpha" bg-color="~border-color" child-align="MiddleCenter">
+        <horizontal id="PlayerOptionsBackgroundPanel" horizontal-fit="PreferredSize" pref-width="120" pref-height="80" bg="round-rect-panel" bg-alpha="~bg-alpha" bg-color="~bg-color"/>
+    </horizontal>
+</vertical>
