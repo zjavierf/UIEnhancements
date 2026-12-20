@@ -92,5 +92,8 @@ Choose which menus get a nice background panel:
 
 ---
 
+## AI Usage Disclaimer
+*Made with AI assistance; manually reviewed and tested on Beat Saber 1.40.8.*
+
 ## This mod is inspired by [LevelerDetailerView](https://git.gay/TheBlackParrot/BS_LevelerDetailerView) by [TheBlackParrot](https://git.gay/TheBlackParrot)
 # PLEASE check out his mods, he's goated
